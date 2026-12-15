@@ -5,95 +5,173 @@
 <body><header><img src="../logo.png" alt="" width="44" height="44"><a class="brand" href="../">AGARA HEART</a>
 <nav><a href="../privacy/">Privacy</a><a href="../terms/">Terms</a><a href="../support/">Support</a><a href="../delete-data/">Delete data</a></nav></header>
 <main><h1>Privacy Policy</h1>
-<p class="meta">AGARA Heart app, version 1.1 and later · Last updated 13 December 2026</p>
-<p class="lead">Short version: your ring data lives on your phone. Agara Cloud is optional. Only if you agree and create an account does the app upload a copy of your readings, daily totals, sleep and workout summaries to Agara's server in Germany, to back them up and sync them between your devices. GPS routes never leave your phone. The AI coach is optional too, and only sends a short summary to an AI provider after you agree to its own disclosure. We do not sell your data, show ads or track you.</p>
+<p class="meta">AGARA Heart app, version 1.1 and later · Data Security &amp; Privacy Statement · Last updated 14 December 2026</p>
+<p class="lead">Short version: your ring data lives on your phone, and the app works fully without an account. Agara Cloud backup and the cloud AI coach are both optional, and each one asks for your agreement first. We never sell your data, show ads, track you or use your data to train AI models.</p>
 
-<h2>Who we are</h2>
-<p>The AGARA Heart app is provided by Agara Life LLC ("we", "us"), the controller of the data described here. Contact: <a href="mailto:support@agaralife.com">support@agaralife.com</a>.</p>
+<h2>1. Who is responsible for your data</h2>
+<p>AGARA Heart is provided by Agara Life LLC ("Agara", "we"), 30 N Gould St, Sheridan, WY 82801, United States, the data controller for the personal data described here. For privacy questions, contact <a href="mailto:support@agaralife.com">support@agaralife.com</a>.</p>
+<p>Agara Cloud runs on servers in <strong>Germany (EU)</strong> managed by our hosting provider. That is where cloud backups are stored; Agara Life LLC remains the legal entity responsible for your data.</p>
 
-<h2>What stays on your phone</h2>
+<h2>2. At a glance</h2>
+<p>Your ring data lives <strong>on your phone</strong>. AGARA Heart works fully <strong>without an account</strong>, and then Agara receives none of your data. <strong>Agara Cloud</strong> is strictly optional: only after you review its consent screen, create an account <strong>and</strong> confirm your email address does the app upload a copy of your health and activity data, to back it up and sync it between your devices. The <strong>AI coach</strong> is also optional. Its cloud version sends your question, the recent messages in that conversation and a short summary of your health numbers to a third-party AI provider, and only after you agree to the coach's own disclosure. Neither Agara nor the AI provider stores coach requests. We never sell your data, show ads, embed analytics or tracking software, or use your data to train AI models.</p>
+
+<h2>3. Two ways to use the app</h2>
+<div class="scroll"><table>
+<tr><th></th><th>Without Agara Cloud (default)</th><th>With Agara Cloud (opt-in)</th></tr>
+<tr><th>Where data lives</th><td>Only on your phone, in the app's private storage.</td><td>On your phone, plus a synced copy on Agara's server tied to your account.</td></tr>
+<tr><th>What Agara receives</th><td><strong>Nothing.</strong> The app makes no network calls of its own.</td><td>Only the categories in section 5, after your explicit consent.</td></tr>
+<tr><th>Account required</th><td>No.</td><td>Email and password. Nothing uploads until you confirm your email.</td></tr>
+<tr><th>AI coach</th><td>On-device coach (iPhone with Apple Intelligence); no data leaves your phone.</td><td>Cloud coach available after a <strong>separate</strong> agreement (section 6).</td></tr>
+<tr><th>Backup &amp; new phone</th><td>Use the app's manual export; Agara keeps no copy.</td><td>Your data syncs back when you sign in on a new device.</td></tr>
+<tr><th>Deleting data</th><td><em>Settings › Privacy › Delete all my data</em>.</td><td>The same, plus <em>Settings › Agara Cloud › Delete account</em>.</td></tr>
+</table></div>
+
+<h2>4. Data stored on your phone (both modes)</h2>
 <ul>
-<li><strong>Ring data</strong> received over Bluetooth: heart rate, blood oxygen (SpO₂), heart-rate variability, stress estimates, sleep, steps, activity, battery and ring settings.</li>
-<li><strong>Your profile</strong> if you enter it (name, age, sex, height, weight, goals), <strong>workouts</strong> including a GPS route if you record one, the <strong>EV40 daily checklist</strong>, <strong>coach conversations</strong> and the app's <strong>settings</strong>.</li>
+<li><strong>Ring data (via Bluetooth):</strong> heart rate, blood oxygen (SpO₂), heart-rate variability (HRV), stress estimates, blood pressure and temperature (where your ring supports them), sleep (times, stages, score), steps, distance, calories, activity, battery level and ring settings.</li>
+<li><strong>What you enter:</strong> profile details (name, age, sex, height, weight, goals), workouts (including a GPS route only if you choose to record one), the EV40 daily checklist and journeys, coach conversations and saved coach notes, meals (if you track nutrition) and app settings.</li>
+<li><strong>Local protection:</strong> stored inside the app's private sandbox and protected by your phone's device encryption and screen lock. If you sign in, sign-in tokens are kept in the iOS Keychain or the Android Keystore.</li>
+<li><strong>Apple Health &amp; Health Connect (optional):</strong> if you enable it, the app <strong>writes</strong> activity, sleep, heart-rate and SpO₂ data to Apple Health or Health Connect for other apps you authorise. On iPhone, <em>Import from Health</em> can pre-fill your profile form; on Android, no Health Connect read permission is requested. Data recorded by other apps in Apple Health or Health Connect is never uploaded to Agara Cloud, never sent to the cloud coach, never used for advertising and never shared.</li>
 </ul>
-<p>Without an Agara Cloud account all of this is stored <strong>only on your phone</strong>, in the app's private storage, and we do not receive it. The app works fully without an account.</p>
-
-<h2>What is uploaded, and only after you opt in</h2>
-<p>Nothing is sent to Agara until you open <em>Settings › Agara Cloud</em>, read the consent screen, tap <em>Agree and continue</em>, and create an account or sign in. You then have <strong>72 hours</strong> to confirm your email address; syncing works during those 72 hours and pauses after them until you confirm. The app uploads:</p>
+<h3>Permissions the app asks for</h3>
 <ul>
-<li><strong>Your account email address.</strong></li>
-<li><strong>Health readings from your ring</strong>: heart rate, blood oxygen (SpO₂), HRV, stress, blood pressure, temperature and the other measurements Agara stores, with their timestamps. This is health data.</li>
-<li><strong>Daily totals</strong>: steps, distance and calories.</li>
-<li><strong>Sleep</strong>: when each night started and ended, the stage minutes and the score.</li>
-<li><strong>Workout summaries</strong>: for each workout, its type, start and end time, duration, calories, distance, and average, lowest and highest heart rate and average blood oxygen. <strong>Not the GPS route</strong>, which stays on your phone.</li>
-<li><strong>The EV40 daily tracker</strong>: which of the eight daily disciplines you ticked each day, and the start and end dates of your EV40 journeys.</li>
-<li><strong>Technical details of the sync</strong>: a random identifier for the app installation, the platform (iOS or Android), the app version and the time of the last sync. This lets us show which devices sync and fix problems.</li>
-<li><strong>The EV40 countdown on your Lock Screen (iPhone, signed-in accounts only)</strong>: to show the countdown to midnight at your reminder time without you opening the app, the app sends our server a push token that Apple issues for this iPhone, your time zone, your reminder time and whether the countdown is switched on, together with the card's short texts in your language. Our server uses them only to ask Apple's push service to start the card at your reminder time and to remove it at midnight. Nothing is sent to your iPhone while the countdown or the reminder is switched off. The token is deleted when you sign out or delete your account, and when Apple reports it is no longer valid. It is not used for advertising or tracking and is not shared with anyone else.</li>
-</ul>
-<p><strong>Not uploaded:</strong> GPS routes, coach conversations, your profile and settings, and sample data. Coach conversations are not stored on our server; the AI coach section below explains what the coach itself sends to an AI provider when you agree to it. Data you have written to Apple Health or Health Connect is not read back and is not sent to us; the app does not read health data from those services for Agara Cloud.</p>
-<p>The app uploads in the background about every two hours when your phone allows it, when you open the app, and when you tap <em>Sync now</em>. You can stop at any time by signing out, and you can delete your account (see below).</p>
-
-<h2>Where it is stored, and who processes it</h2>
-<ul>
-<li><strong>Agara's server.</strong> Cloud data is stored against your account on servers in <strong>Germany (EU)</strong>, operated by our hosting provider.</li>
-<li><strong>Google Firebase Authentication</strong> (Google LLC) is our processor for sign-in. It holds your email address and your password in hashed form, and sends the verification and password-reset emails. Agara never sees your password. Google processes this data under its own terms and privacy policy.</li>
-<li><strong>Our hosting provider</strong> (in Germany) runs those servers. It provides the machines and the network and may not use the data for its own purposes.</li>
-<li><strong>Apple Push Notification service</strong> (iPhone only) delivers the EV40 countdown described above. It receives the push token and the card's short texts, never health readings.</li>
-</ul>
-<p>Health data is stored on our server only, not with Google. The AI coach is the one exception, and only with your separate agreement (see below). We use no analytics or advertising service, and the app contains no advertising or tracking software.</p>
-
-<h2>Why we use it</h2>
-<p>Only to run Agara Cloud: to back up your data and sync it between your devices, to sign you in and verify your email, to keep the service secure and to answer your support requests. We do not use it for advertising, profiling or marketing, and we do not use it to train models.</p>
-
-<h2>The AI coach</h2>
-<p>The coach is optional. When you use the cloud coach, your question and a short numeric summary of your health data are sent through our proxy to a third-party AI provider so it can write an answer. This happens only after you sign in and agree on the coach's own disclosure screen. That screen is separate from the Agara Cloud backup consent: agreeing to back up your data does not turn the cloud coach on.</p>
-<ul>
-<li><strong>What is sent:</strong> your question and a short numeric summary of your recent readings, sleep and activity. Not your raw sensor data, and not your name, email address, city or location.</li>
-<li><strong>Who answers:</strong> OpenCode Go, running a DeepSeek model. It is a third-party AI provider, not Agara, and it receives only the question and that summary.</li>
-<li><strong>Retention:</strong> the provider agrees to zero-day retention and does not train on your data. Our proxy holds a question and its answer in memory only while the coach is answering, then drops them. We do not store coach conversations on our server.</li>
-<li><strong>Changing your mind:</strong> <em>Settings › AI Coach › Cloud coach consent › Withdraw</em>. Cloud answers stop at once and the coach stops sending anything. On iPhone the coach then answers on your phone's own model.</li>
-</ul>
-<p>If you never agree to the coach's disclosure, the cloud coach cannot be used and none of this is sent.</p>
-
-<h2>Permissions we ask for, and why</h2>
-<ul>
-<li><strong>Bluetooth</strong>: to find and talk to your ring. Not used to locate you.</li>
-<li><strong>Notifications</strong>: sync and measurement alerts. Optional.</li>
-<li><strong>Location (while using the app)</strong>: only to record a workout route. Optional. Routes are not uploaded.</li>
-<li><strong>Apple Health / Health Connect</strong>: optional. If you allow it, the app writes your activity, sleep, heart-rate and oxygen data there so other apps you choose can use it. You control this in the Health app or Health Connect and can revoke it at any time. We do not use data from Apple Health or Health Connect for advertising and do not share it.</li>
-<li><strong>Internet</strong>: used by Agara Cloud once you have opted in, by Google's sign-in service, and by the AI coach once you have agreed to its own disclosure. Nothing else in the app uses the network.</li>
+<li><strong>Bluetooth:</strong> to find and talk to your ring. Not used to locate you.</li>
+<li><strong>Notifications:</strong> sync, measurement and EV40 reminders. Optional.</li>
+<li><strong>Location (while using the app):</strong> only to record a workout route. Optional. Routes are never uploaded.</li>
+<li><strong>Apple Health / Health Connect:</strong> optional, as described above. You can revoke it at any time in the Health app or Health Connect.</li>
+<li><strong>Internet:</strong> used only by Agara Cloud once you opt in, by Google's sign-in service, and by the cloud coach once you agree to its disclosure.</li>
 </ul>
 
-<h2>Sharing</h2>
-<p>We do not sell your data and we do not share it with third parties for their own use. It is disclosed only to the processors above, and where the law requires it. Files you export from the app go where you send them.</p>
+<h2>5. Data uploaded with Agara Cloud (opt-in only)</h2>
+<p>Nothing is sent to Agara until all three steps are done:</p>
+<ol>
+<li>You open <em>Settings › Agara Cloud</em>, review the consent screen and tap <em>Agree and continue</em>.</li>
+<li>You create an account or sign in.</li>
+<li>You confirm your email address from the message we send.</li>
+</ol>
+<p>Until then nothing is uploaded and your data stays only on your phone. Once your email is confirmed, the app uploads:</p>
+<div class="scroll"><table>
+<tr><th>Category</th><th>Exactly what</th><th>Why</th></tr>
+<tr><td>Account</td><td>Email address and an internal account ID.</td><td>Sign-in, email confirmation, support.</td></tr>
+<tr><td>Health readings</td><td>Heart rate, SpO₂, HRV, stress, blood pressure, temperature and the other stored measurements, with their timestamps.</td><td>Backup and sync.</td></tr>
+<tr><td>Daily totals</td><td>Steps, distance, calories and workout minutes.</td><td>Backup and sync.</td></tr>
+<tr><td>Sleep</td><td>Start and end times, sleep-stage minutes and sleep score.</td><td>Backup and sync.</td></tr>
+<tr><td>Workouts</td><td>Session type, start and end times, duration, calories, distance, average / minimum / maximum heart rate and average SpO₂. <strong>Never the GPS route.</strong></td><td>Backup and sync.</td></tr>
+<tr><td>EV40 tracker</td><td>Which of the eight daily disciplines you checked off, and your journeys' start and end dates.</td><td>Sync between devices.</td></tr>
+<tr><td>Sync details</td><td>A random ID for this app installation, the platform (iOS or Android), the app version and the last-sync time.</td><td>Device list and troubleshooting.</td></tr>
+<tr><td>Countdown push (iPhone, optional)</td><td>Push tokens Apple issues for this iPhone, your time zone, your EV40 reminder time and the countdown's on-screen text.</td><td>Starts the EV40 Lock Screen countdown at your reminder time and ends it at midnight.</td></tr>
+</table></div>
+<p><strong>Never uploaded to Agara Cloud:</strong> GPS routes, profile details (name, age, sex, height, weight), coach conversations and notes, meals, app settings, sample/demo data, and anything recorded by other apps in Apple Health or Health Connect.</p>
+<p><strong>When:</strong> the app syncs in the background when your phone allows it (about every two hours), when you open the app, and whenever you tap <em>Sync now</em>.</p>
 
-<h2>Security</h2>
-<p>Data travels between the app and our servers over an encrypted connection (TLS), and the app only accepts certificates for our server from a fixed set of certificate authorities, so a forged certificate is refused. Cloud data is accessible only to your account: our servers accept a request only with a valid sign-in token and return only that account's data. Sign-in tokens are stored in your phone's secure storage (iOS Keychain, or the Android Keystore). Locally, your data is protected by your phone's own security (screen lock, encryption, app sandbox). No system is perfectly secure.</p>
-<p>The ring connects to your phone over Bluetooth Low Energy. The ring does not currently support a secure pairing passcode, so keep it with you; someone within Bluetooth range could try to connect to it while it is not connected to your phone.</p>
-
-<h2>How long we keep data</h2>
-<p>Cloud data is kept until you delete your account. Deleting it erases your readings, daily totals, sleep records, workout summaries, EV40 records, push registrations, device entries and your account from our live database, and your sign-in record from Google Firebase Authentication.</p>
-<p><strong>Backups.</strong> To protect against data loss we keep copies of the cloud database on the same server, readable only by its administrators: a continuous backup that keeps 7 days of history, a copy for our own administration that is refreshed every 15 minutes, and a full copy taken before each update of the server software. After you delete your account, your data leaves the continuous backup within 7 days and the administration copy within about two hours. The full copies taken before server updates are <strong>kept and not removed automatically</strong>, so data from a deleted account remains in the copies made before you deleted it. Backups are kept only to recover the service after a failure, are not used for anything else and are not shared. Data on your phone stays until you delete it there. Data you wrote to Apple Health or Health Connect stays there until you delete it in those apps.</p>
-
-<h2>How to delete your data</h2>
+<h2>6. The AI coach</h2>
+<p>Choose your coach in <em>Settings › AI Coach › Provider</em>:</p>
 <ul>
-<li><strong>In the app:</strong> <em>Settings › Agara Cloud › Delete account</em>. This erases the cloud copy for good. Your data on the phone stays.</li>
-<li><strong>Without the app:</strong> ask us by email, from the address of your account, at <a href="mailto:support@agaralife.com">support@agaralife.com</a>. We confirm the request with that address and delete within 30 days.</li>
-<li><strong>Data on your phone:</strong> <em>Settings › Privacy › Delete all my data</em>. This also signs you out on that phone, but does not delete your cloud account.</li>
+<li><strong>On-device coach</strong> (iPhone with Apple Intelligence): runs entirely on your phone; no data leaves the device.</li>
+<li><strong>Agara Cloud coach</strong> (optional): needs a confirmed Agara Cloud account <strong>and</strong> a separate agreement to the coach's own disclosure (<em>Review and agree</em>, in the Coach tab or <em>Settings › AI Coach</em>). Turning on Agara Cloud backup does <strong>not</strong> turn on the cloud coach.</li>
 </ul>
-<p>Details and steps are on <a href="../delete-data/">How to delete your data or account</a>.</p>
+<div class="card notice"><strong>Android, before version 1.1.3:</strong> the coach's separate agreement arrives on Android with AGARA Heart 1.1.3. In earlier Android versions, agreeing to the Agara Cloud consent also allowed the cloud coach to be used. After you update, the cloud coach asks for its own agreement before it sends anything else.</div>
+<h3>How cloud coach requests work</h3>
+<ul>
+<li><strong>Route and provider:</strong> requests travel over an encrypted connection from the app to Agara's server, and from there to our third-party AI provider, <strong>OpenCode Go</strong>. Agara's server adds no personal details of its own except a pseudonymous session code derived from your account (it contains no name or email), so the provider can keep the requests of a session together.</li>
+<li><strong>What the app sends</strong> with each question:
+<ul>
+<li>your question as you wrote it, and the recent messages in that conversation;</li>
+<li>a numeric summary: rounded age, sex, height and weight, units, goals, today's and 7-day totals, latest readings, last night's sleep, and recent workouts (type, start time, duration);</li>
+<li>the ring's name, battery level and last-sync time;</li>
+<li>coach notes saved in the app;</li>
+<li>meals (name, type, time, calories) and daily nutrition totals, only if you track nutrition and choose to share them with the coach;</li>
+<li>while answering, the coach may ask the app for daily or hourly numeric summaries of these same metrics.</li>
+</ul></li>
+<li><strong>Never sent automatically:</strong> your name, email address, city or location, GPS routes, photos, raw sensor streams, or data recorded by other apps in Apple Health or Health Connect. Anything you type in a question is sent as you wrote it, so leave out personal details you do not want to share.</li>
+<li><strong>Retention:</strong> Agara's server holds a request and its reply in memory only while the answer is being written, then discards them; it logs only counts, timing and cost, never the text. OpenCode Go processes requests under a <strong>zero-data-retention</strong> agreement: requests are neither stored nor used to train models. That agreement renews monthly; the current term runs to 31 December 2026. Conversation history is stored only on your phone.</li>
+<li><strong>Withdraw consent:</strong> <em>Settings › AI Coach › Cloud coach consent › Withdraw</em>. Cloud answers stop at once, and the coach switches back to on-device or can be turned off.</li>
+</ul>
 
-<h2>Your rights</h2>
-<p>You can ask to access, correct, export or delete your data, and to object to or restrict how it is used. In the app you can export your data from <em>Settings › Data &amp; Export</em>; the cloud copy contains the same readings, daily totals, sleep, workout summaries and EV40 tracker. Deleting your account is available in the app at any time. If you are in the EU, the UK or California, these are your rights under the GDPR, the UK GDPR and the CCPA/CPRA; we do not sell or share personal information for advertising and do not discriminate against you for using these rights. To use any right, or to complain, email <a href="mailto:support@agaralife.com">support@agaralife.com</a>. You may also contact your local data protection authority. We rely on your consent (the consent screen) for cloud processing, which you can withdraw at any time by signing out or deleting your account.</p>
+<h2>7. Who processes your data</h2>
+<div class="scroll"><table>
+<tr><th>Who</th><th>What they receive</th><th>Role</th></tr>
+<tr><td>Agara Life LLC (Sheridan, WY, USA)</td><td>The Agara Cloud data in section 5, stored on our servers in Germany (EU).</td><td>Data controller.</td></tr>
+<tr><td>Our hosting provider (Germany, EU)</td><td>The server hardware and network that hold the stored cloud data.</td><td>Processor, infrastructure only; may not use the data.</td></tr>
+<tr><td>Google Firebase Authentication (Google LLC)</td><td>Your email address and hashed password; it sends confirmation and password-reset emails.</td><td>Processor for sign-in. Agara never sees your password; health data is never sent to Google.</td></tr>
+<tr><td>OpenCode Go (AI provider)</td><td>Cloud coach requests only (section 6), and only after the coach's separate consent.</td><td>Processor for coach answers, under zero-data-retention terms.</td></tr>
+<tr><td>Apple Push Notification service</td><td>Push tokens and countdown text (iPhone EV40 countdown only).</td><td>Delivers the Lock Screen countdown.</td></tr>
+</table></div>
+<p>AGARA Heart contains no advertising, analytics, attribution or crash-reporting SDKs. We do not sell, rent or share your data for anyone else's use, and we disclose it beyond the processors above only where the law requires. Files you export from the app go where you send them.</p>
 
-<h2>Where your data is processed</h2>
-<p>Agara Cloud data is stored in <strong>Germany (EU)</strong>, on servers operated by our hosting provider. Google Firebase Authentication may process sign-in data (your email address and hashed password) in the United States and other countries where Google operates. When you use the cloud coach, your question and its summary are processed by the AI provider in its own region. If you are outside the EU, your Agara Cloud data is transferred to Germany when you use Agara Cloud.</p>
+<h2>8. How your data is secured</h2>
+<ul>
+<li><strong>In transit:</strong> every connection to Agara uses TLS (HTTPS), and the apps pin Agara's server to a fixed set of certificate authorities, so a forged certificate is refused.</li>
+<li><strong>Access control:</strong> the server accepts a request only with a valid, unexpired sign-in token and returns only that account's data. Uploads require a confirmed email address. Administrative and database interfaces are not reachable from the public internet.</li>
+<li><strong>Credentials and secrets:</strong> passwords are held only in hashed form by Google Firebase Authentication; Agara never sees or stores them. Server secrets (such as the Apple push key) live only in restricted files on the server, never in the apps or their source code.</li>
+<li><strong>On your phone:</strong> data stays inside the app sandbox, protected by device encryption and screen lock. Sign-in tokens are kept in the iOS Keychain or Android Keystore and removed when you sign out.</li>
+<li><strong>Data minimisation:</strong> the coach receives numeric summaries rather than raw sensor streams, workouts are uploaded without GPS routes, and push registrations carry no health readings.</li>
+<li><strong>The ring:</strong> it connects over Bluetooth Low Energy without a pairing passcode. Keep it with you; someone within Bluetooth range could try to connect to it while it is not connected to your phone.</li>
+</ul>
+<div class="card notice"><strong>Breach notification.</strong> No system is perfectly secure. If we learn of a security breach affecting your data, we will notify you and the relevant supervisory authorities as the law requires.</div>
 
-<h2>Children</h2>
-<p>AGARA Heart is intended for adults. It is not directed at children under 13 (or under 16 where the law sets that age), and we do not knowingly collect data from them. If you believe a child has created an account, email us and we will delete it.</p>
+<h2>9. Data retention and backups</h2>
+<ul>
+<li><strong>On your phone:</strong> kept until you delete it in the app or uninstall the app.</li>
+<li><strong>On Agara's server:</strong> kept until you delete your account. Deleting your account erases your health readings, daily totals, sleep, workout summaries, EV40 records, push registrations, device entries and account record from the live database, together with your sign-in record in Google Firebase Authentication.</li>
+<li><strong>Disaster-recovery backups:</strong> copies of the database are kept on the same servers, readable only by system administrators, and used only to recover the service after a failure, never shared or used for anything else:
+<ul>
+<li>a continuous rolling backup that keeps 7 days of history;</li>
+<li>an administration copy refreshed every 15 minutes;</li>
+<li>full copies taken before each server software update, deleted automatically after 30 days.</li>
+</ul>
+A deleted account leaves every backup within <strong>30 days</strong>. If a backup is ever restored, accounts deleted since it was made are deleted again before the service resumes.</li>
+<li><strong>Coach requests and health platforms:</strong> cloud coach requests and answers are not kept (section 6). Data written to Apple Health or Health Connect stays there until you remove it in those apps.</li>
+</ul>
 
-<h2>Changes</h2>
-<p>We will post changes on this page and update the date above. Material changes will also be announced in the app, and any new kind of data that leaves your phone will ask for your consent first.</p></main>
+<h2>10. Your privacy controls</h2>
+<div class="scroll"><table>
+<tr><th>What you want to do</th><th>Where to do it</th></tr>
+<tr><td>Use the app without an account</td><td>Skip Agara Cloud; all core features work on your phone.</td></tr>
+<tr><td>Stop uploads from one phone</td><td><em>Settings › Agara Cloud › Sign out</em>. Your cloud copy stays on the server until you delete the account.</td></tr>
+<tr><td>Withdraw Agara Cloud consent and delete the cloud copy</td><td><em>Settings › Agara Cloud › Delete account</em>. Without the app: email <a href="mailto:support@agaralife.com">support@agaralife.com</a> from your account's address (we verify the request and delete within 30 days), or see <a href="../delete-data/">How to delete your data or account</a>.</td></tr>
+<tr><td>Delete all data on this phone</td><td><em>Settings › Privacy › Delete all my data</em>.</td></tr>
+<tr><td>Export your data</td><td><em>Settings › Data &amp; Export</em>.</td></tr>
+<tr><td>Withdraw cloud coach consent</td><td><em>Settings › AI Coach › Cloud coach consent › Withdraw</em>, or switch the Provider to on-device.</td></tr>
+<tr><td>Stop Apple Health / Health Connect access</td><td>In the Apple Health app or Android Health Connect.</td></tr>
+<tr><td>Stop the Lock Screen countdown</td><td>Turn off the EV40 reminder or <em>Countdown to midnight</em>.</td></tr>
+</table></div>
+
+<h2>11. Why we may use your data (legal bases)</h2>
+<div class="scroll"><table>
+<tr><th>Purpose</th><th>Data</th><th>Legal basis (GDPR)</th></tr>
+<tr><td>Backing up and syncing your health and activity data</td><td>Section 5</td><td>Explicit consent (Art. 6(1)(a) and 9(2)(a)), given on the Agara Cloud consent screen.</td></tr>
+<tr><td>Answering your questions with the cloud AI coach</td><td>Section 6</td><td>Explicit consent (Art. 6(1)(a) and 9(2)(a)), given separately on the coach's disclosure.</td></tr>
+<tr><td>Your account: sign-in, email confirmation, password reset, support</td><td>Email address, account ID</td><td>Providing the service you asked for (Art. 6(1)(b)).</td></tr>
+<tr><td>Service security and reliability: access checks, request counts and timing, recovery backups</td><td>Technical data; backups of section 5 data</td><td>Our legitimate interest in a secure, reliable service (Art. 6(1)(f)); for health data within backups, your cloud backup consent.</td></tr>
+<tr><td>iPhone Lock Screen countdown</td><td>Push tokens, time zone, reminder time, countdown text</td><td>Providing the feature you turned on (Art. 6(1)(b)).</td></tr>
+<tr><td>Legal compliance: lawful requests, breach reporting</td><td>Only what the obligation requires</td><td>Legal obligation (Art. 6(1)(c)).</td></tr>
+</table></div>
+<p>You can withdraw any consent at any time (section 10). Withdrawing does not affect processing carried out before it.</p>
+
+<h2>12. Your legal rights</h2>
+<p>You have the right to access, correct, export or delete your personal data, to restrict its processing, and to object to processing based on our legitimate interests. Where they apply, these are your rights under the GDPR, the UK GDPR and the CCPA/CPRA. We never discriminate against you for using them. To make a request, email <a href="mailto:support@agaralife.com">support@agaralife.com</a>; we respond within one month. You also have the right to complain to a data protection supervisory authority, in particular where you live or work.</p>
+
+<h2>13. Where data is processed and transferred</h2>
+<ul>
+<li><strong>Agara Cloud data:</strong> stored in Germany (EU) on servers operated by our hosting provider. If you live outside the EU and use Agara Cloud, your data is transferred to Germany.</li>
+<li><strong>Sign-in data:</strong> Google Firebase Authentication may process your email address and hashed password in the United States and other countries where Google operates, relying on the EU–US Data Privacy Framework and the European Commission's Standard Contractual Clauses.</li>
+<li><strong>Cloud coach requests:</strong> processed outside the EU by OpenCode Go (section 6). They are sent only with your explicit consent to the coach's disclosure, which names the provider, and they are not stored.</li>
+<li><strong>Administration:</strong> Agara Life LLC is based in the United States; authorised administrators reach our servers in Germany only over encrypted connections.</li>
+</ul>
+
+<h2>14. Children</h2>
+<p>AGARA Heart is not directed at children under 13 (or under 16 where local law requires), and we do not knowingly collect their personal data. If you believe a child has created an account, email us and we will delete it.</p>
+
+<h2>15. Changes to this statement</h2>
+<p>We update this statement whenever the app's handling of data changes. The date at the top shows the latest version, and material changes are shown in the app before they take effect.</p>
+
+<h2>Links and support</h2>
+<ul>
+<li><a href="../delete-data/">How to delete your data or account</a></li>
+<li><a href="../support/">Support</a> · <a href="mailto:support@agaralife.com">support@agaralife.com</a></li>
+<li><a href="../terms/">Terms of Use</a></li>
+</ul></main>
 <footer>© 2026 Agara Life LLC. AGARA Heart is a wellness product, not a medical device. ·
 <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms</a> · <a href="../support/">Support</a> ·
 <a href="mailto:support@agaralife.com">support@agaralife.com</a></footer></body></html>
